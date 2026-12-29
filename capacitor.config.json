@@ -1,0 +1,8 @@
+{
+  "appId": "com.sardarmobeen.deepvault",
+  "appName": "DeepVault Lost Frontier",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
